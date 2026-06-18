@@ -1,8 +1,12 @@
+* {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0px;
+}
+
 .section-one {
     display: flex;
     flex-direction: column;
-    margin-left: 250px;
-    margin-right: 250px;
+    background-color: #1F2937;
 }
 
 
@@ -10,6 +14,9 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding-left: 250px;
+    padding-right: 250px;
+    padding-top: 15px;
 }
 
 .header-links ul {
@@ -24,6 +31,7 @@ ul {
 
 a {
     text-decoration: none;
+    color: grey;
 }
 
 
@@ -33,8 +41,8 @@ a {
     align-content: center;
     padding-top: 150px;
     padding-bottom: 100px;
-    padding-left: 200px;
-    padding-right: 200px;
+    padding-left: 300px;
+    padding-right: 300px;
 
 }
 
@@ -47,19 +55,26 @@ a {
 }
 
 .main-content-text-title {
-    font-weight: bold;
-    font-size: 45px;
+    font-weight: 900;
+    font-size: 48px;
+    color: #F9FAF8;
 }
 
 
 .main-content-text-intro {
     font-style: italic;
+    font-size: 18px;
+    color: #E5E7EB;
 }
 
 .signup-top {
-    width: 100px;
+    width: 120px;
     height: 30px;
     align-self: flex-start;
+    background-color: #3882F6;
+    border-radius: 15%;
+    color: white;
+    overflow: hidden;
 }
                
 
@@ -72,14 +87,15 @@ a {
     gap: 75px;
 }
 .section-two-title {
-    font-weight: 700;
-    font-size: 35px;
+    font-weight: 900;
+    font-size: 36px;
+    color: #1F2937;
 }
 
 .random-information {
     display: flex;
     justify-content: center;
-    gap: 75px;
+    gap: 65px;
 }
 
 .random-information-content {
@@ -92,10 +108,12 @@ a {
 img {
     border-radius: 15%;
     overflow: hidden;
+    border-color: #3882F6;
 }
 
 .random-information-text {
     text-align: center;
+    width: 160px;
 }
     
 
@@ -104,6 +122,7 @@ img {
     display: flex;
     justify-content: center;
     align-items: center;
+    background-color: #E5E7EB;
 }
 
 .section-three-inner {
@@ -114,9 +133,11 @@ img {
 }
 
 .quote {
-    font-size: 30px;
+    font-size: 36px;
     font-style: italic;
-    width: 600px;
+    font-weight: 300px;
+    width: 750px;
+    color: #1F2937;
 }
 
 .quote-origin {
@@ -136,8 +157,14 @@ img {
     display: flex;
     gap: 150px;
     margin-top: 100px;
+    margin-bottom: 50px;
     width: 900px;
     justify-content: center;
+    background-color: #3882F6;
+    color: white;
+    border-radius: 5%;
+    overflow: hidden;
+    padding: 50px;
 }
 
 .call-to-action {
@@ -147,7 +174,7 @@ img {
 }
 
 .CTA-top {
-    font-size: 25px;
+    font-size: 35px;
     font-weight: bold;
 }
 
@@ -157,17 +184,27 @@ img {
 }
 
 .signup-bottom {
-    width: 100px;
-    height: 30px;
-    align-self: flex-end;
+    width: 150px;
+    height: 60px;
+    align-self: flex-end;   
+    background-color: #3882F6;
+    border-radius: 15%;
+    color: white;
+    overflow: hidden;
+    border-color: white;
+    font-size: 15px;
+    font-weight: bold;
 }
 
 .footer {
     display: flex;
-    margin: 20px;
     justify-content: center;
+    background-color: #1F2937;
+    padding-top: 15px;
+    padding-bottom: 15px;
 }
 
 .copyright-message {
     font-size: 15px;
+    color: white;
 }
